@@ -1,0 +1,2 @@
+var g_data = {"7":["work.clk_divider",100.00,1],"1":["work.i2c_interface",38.80,1],"6":["work.i2c_master",90.92,1],"3":["work.i2c_pkg",45.22,1],"8":["work.i2c_slave_model",51.54,1],"5":["work.tb_top",100.00,1]};
+processDuLinks(g_data);

@@ -1,0 +1,165 @@
+# vsim -c top_optimized "+UVM_TESTNAME=i2c_data_pattern_test" "+ntb_random_seed=5301" -coverage -do "do run.do" 
+# Start time: 18:23:09 on Mar 13,2026
+# //  Questa Sim-64
+# //  Version 2021.1 win64 Jan 19 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading sv_std.std
+# Loading work.i2c_interface(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.i2c_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.i2c_interface(fast__2)
+# Loading work.i2c_master(fast)
+# Loading work.clk_divider(fast)
+# Loading work.i2c_slave_model(fast)
+# Loading D:/TOOL/QuestaSim/uvm-1.1d\win64\uvm_dpi.dll
+# do run.do
+# 1
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test i2c_data_pattern_test...
+# UVM_INFO @ 0: reporter [UVMTOP] UVM testbench topology:
+# -------------------------------------------------------------------
+# Name                        Type                        Size  Value
+# -------------------------------------------------------------------
+# uvm_test_top                i2c_data_pattern_test       -     @472 
+#   i2c_env_h                 i2c_env                     -     @482 
+#     i2c_agent_h             i2c_agent                   -     @494 
+#       i2c_coverage_h        i2c_coverage                -     @648 
+#         analysis_imp        uvm_analysis_imp            -     @655 
+#       i2c_driver_h          i2c_driver                  -     @611 
+#         rsp_port            uvm_analysis_port           -     @626 
+#         seq_item_port       uvm_seq_item_pull_port      -     @618 
+#       i2c_input_monitor_h   i2c_input_monitor           -     @634 
+#         input_port          uvm_analysis_port           -     @680 
+#       i2c_output_monitor_h  i2c_output_monitor          -     @641 
+#         output_port         uvm_analysis_port           -     @689 
+#       i2c_scoreboard_h      i2c_scoreboard              -     @663 
+#         analysis_imp        uvm_analysis_imp            -     @670 
+#         input_f             uvm_tlm_analysis_fifo #(T)  -     @697 
+#           analysis_export   uvm_analysis_imp            -     @736 
+#           get_ap            uvm_analysis_port           -     @728 
+#           get_peek_export   uvm_get_peek_imp            -     @712 
+#           put_ap            uvm_analysis_port           -     @720 
+#           put_export        uvm_put_imp                 -     @704 
+#       i2c_sequencer_h       i2c_sequencer               -     @502 
+#         rsp_export          uvm_analysis_export         -     @509 
+#         seq_item_export     uvm_seq_item_pull_imp       -     @603 
+#         arbitration_queue   array                       0     -    
+#         lock_queue          array                       0     -    
+#         num_last_reqs       integral                    32    'd1  
+#         num_last_rsps       integral                    32    'd1  
+# -------------------------------------------------------------------
+# 
+# UVM_INFO ../verif/test/i2c_test.svh(191) @ 0: uvm_test_top [TEST] === DAY3: i2c_data_pattern_test ===
+# UVM_INFO ../verif/seq/i2c_sequence.svh(287) @ 0: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_sequencer_h@@seq [I2C_SEQ] *** DATA PATTERNS: walking-1, walking-0, checker ***
+# UVM_INFO ../verif/tb/i2c_interface.sv(90) @ 240760: reporter [I2C_IF] DUT Reset done
+# UVM_INFO ../verif/env/i2c_driver.svh(27) @ 240760: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_driver_h [I2C_DRIVER] Driving: addr=0x49 | rw=0(WR) | wr=0x01 | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_scoreboard.svh(56) @ 201738360: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_scoreboard_h [I2C_SCB] PASS [WRITE] addr=0x49 | rw=0(WR) | wr=0x01 | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_driver.svh(27) @ 209109320: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_driver_h [I2C_DRIVER] Driving: addr=0x49 | rw=0(WR) | wr=0x02 | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_scoreboard.svh(56) @ 408273400: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_scoreboard_h [I2C_SCB] PASS [WRITE] addr=0x49 | rw=0(WR) | wr=0x02 | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_driver.svh(27) @ 415644360: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_driver_h [I2C_DRIVER] Driving: addr=0x49 | rw=0(WR) | wr=0x04 | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_scoreboard.svh(56) @ 614808440: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_scoreboard_h [I2C_SCB] PASS [WRITE] addr=0x49 | rw=0(WR) | wr=0x04 | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_driver.svh(27) @ 622179400: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_driver_h [I2C_DRIVER] Driving: addr=0x49 | rw=0(WR) | wr=0x08 | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_scoreboard.svh(56) @ 821343480: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_scoreboard_h [I2C_SCB] PASS [WRITE] addr=0x49 | rw=0(WR) | wr=0x08 | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_driver.svh(27) @ 828714440: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_driver_h [I2C_DRIVER] Driving: addr=0x49 | rw=0(WR) | wr=0x10 | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_scoreboard.svh(56) @ 1027878520: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_scoreboard_h [I2C_SCB] PASS [WRITE] addr=0x49 | rw=0(WR) | wr=0x10 | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_driver.svh(27) @ 1035249480: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_driver_h [I2C_DRIVER] Driving: addr=0x49 | rw=0(WR) | wr=0x20 | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_scoreboard.svh(56) @ 1234413560: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_scoreboard_h [I2C_SCB] PASS [WRITE] addr=0x49 | rw=0(WR) | wr=0x20 | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_driver.svh(27) @ 1241784520: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_driver_h [I2C_DRIVER] Driving: addr=0x49 | rw=0(WR) | wr=0x40 | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_scoreboard.svh(56) @ 1440948600: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_scoreboard_h [I2C_SCB] PASS [WRITE] addr=0x49 | rw=0(WR) | wr=0x40 | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_driver.svh(27) @ 1448319560: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_driver_h [I2C_DRIVER] Driving: addr=0x49 | rw=0(WR) | wr=0x80 | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_scoreboard.svh(56) @ 1647483640: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_scoreboard_h [I2C_SCB] PASS [WRITE] addr=0x49 | rw=0(WR) | wr=0x80 | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_driver.svh(27) @ 1654854600: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_driver_h [I2C_DRIVER] Driving: addr=0x49 | rw=0(WR) | wr=0xfe | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_scoreboard.svh(56) @ 1854018680: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_scoreboard_h [I2C_SCB] PASS [WRITE] addr=0x49 | rw=0(WR) | wr=0xfe | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_driver.svh(27) @ 1861389640: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_driver_h [I2C_DRIVER] Driving: addr=0x49 | rw=0(WR) | wr=0xfd | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_scoreboard.svh(56) @ 2060553720: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_scoreboard_h [I2C_SCB] PASS [WRITE] addr=0x49 | rw=0(WR) | wr=0xfd | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_driver.svh(27) @ 2067924680: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_driver_h [I2C_DRIVER] Driving: addr=0x49 | rw=0(WR) | wr=0xfb | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_scoreboard.svh(56) @ 2267088760: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_scoreboard_h [I2C_SCB] PASS [WRITE] addr=0x49 | rw=0(WR) | wr=0xfb | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_driver.svh(27) @ 2274459720: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_driver_h [I2C_DRIVER] Driving: addr=0x49 | rw=0(WR) | wr=0xf7 | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_scoreboard.svh(56) @ 2473623800: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_scoreboard_h [I2C_SCB] PASS [WRITE] addr=0x49 | rw=0(WR) | wr=0xf7 | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_driver.svh(27) @ 2480994760: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_driver_h [I2C_DRIVER] Driving: addr=0x49 | rw=0(WR) | wr=0xef | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_scoreboard.svh(56) @ 2680158840: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_scoreboard_h [I2C_SCB] PASS [WRITE] addr=0x49 | rw=0(WR) | wr=0xef | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_driver.svh(27) @ 2687529800: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_driver_h [I2C_DRIVER] Driving: addr=0x49 | rw=0(WR) | wr=0xdf | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_scoreboard.svh(56) @ 2886693880: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_scoreboard_h [I2C_SCB] PASS [WRITE] addr=0x49 | rw=0(WR) | wr=0xdf | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_driver.svh(27) @ 2894064840: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_driver_h [I2C_DRIVER] Driving: addr=0x49 | rw=0(WR) | wr=0xbf | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_scoreboard.svh(56) @ 3093228920: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_scoreboard_h [I2C_SCB] PASS [WRITE] addr=0x49 | rw=0(WR) | wr=0xbf | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_driver.svh(27) @ 3100599880: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_driver_h [I2C_DRIVER] Driving: addr=0x49 | rw=0(WR) | wr=0x7f | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_scoreboard.svh(56) @ 3299763960: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_scoreboard_h [I2C_SCB] PASS [WRITE] addr=0x49 | rw=0(WR) | wr=0x7f | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_driver.svh(27) @ 3307134920: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_driver_h [I2C_DRIVER] Driving: addr=0x49 | rw=0(WR) | wr=0xaa | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_scoreboard.svh(56) @ 3506299000: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_scoreboard_h [I2C_SCB] PASS [WRITE] addr=0x49 | rw=0(WR) | wr=0xaa | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_driver.svh(27) @ 3513669960: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_driver_h [I2C_DRIVER] Driving: addr=0x49 | rw=0(WR) | wr=0x55 | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_scoreboard.svh(56) @ 3712834040: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_scoreboard_h [I2C_SCB] PASS [WRITE] addr=0x49 | rw=0(WR) | wr=0x55 | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_driver.svh(27) @ 3720205000: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_driver_h [I2C_DRIVER] Driving: addr=0x08 | rw=1(RD) | wr=0x00 | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_scoreboard.svh(70) @ 3919369080: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_scoreboard_h [I2C_SCB] PASS [READ] addr=0x08 rd_data=0xab
+# UVM_INFO ../verif/env/i2c_driver.svh(27) @ 3926740040: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_driver_h [I2C_DRIVER] Driving: addr=0x77 | rw=1(RD) | wr=0x00 | rd=0x00 | ack_err=0
+# UVM_INFO ../verif/env/i2c_scoreboard.svh(70) @ 4125904120: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_scoreboard_h [I2C_SCB] PASS [READ] addr=0x77 rd_data=0xab
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 4133275080: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../verif/env/i2c_coverage.svh(67) @ 4133275080: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_coverage_h [I2C_COV] ============ COVERAGE REPORT ============
+# UVM_INFO ../verif/env/i2c_coverage.svh(68) @ 4133275080: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_coverage_h [I2C_COV]   Total samples : 20
+# UVM_INFO ../verif/env/i2c_coverage.svh(69) @ 4133275080: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_coverage_h [I2C_COV]   i2c_cov       : 66.67%
+# UVM_INFO ../verif/env/i2c_coverage.svh(71) @ 4133275080: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_coverage_h [I2C_COV] =========================================
+# UVM_INFO ../verif/env/i2c_scoreboard.svh(83) @ 4133275080: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_scoreboard_h [I2C_SCB] ========================================
+# UVM_INFO ../verif/env/i2c_scoreboard.svh(84) @ 4133275080: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_scoreboard_h [I2C_SCB]   PASS      : 20
+# UVM_INFO ../verif/env/i2c_scoreboard.svh(85) @ 4133275080: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_scoreboard_h [I2C_SCB]   FAIL      : 0
+# UVM_INFO ../verif/env/i2c_scoreboard.svh(86) @ 4133275080: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_scoreboard_h [I2C_SCB]   ACK ERROR : 0
+# UVM_INFO ../verif/env/i2c_scoreboard.svh(87) @ 4133275080: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_scoreboard_h [I2C_SCB] ========================================
+# UVM_INFO ../verif/env/i2c_scoreboard.svh(89) @ 4133275080: uvm_test_top.i2c_env_h.i2c_agent_h.i2c_scoreboard_h [I2C_SCB]   *** ALL TESTS PASSED ***
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   58
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [I2C_COV]     4
+# [I2C_DRIVER]    20
+# [I2C_IF]     1
+# [I2C_SCB]    26
+# [I2C_SEQ]     1
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVMTOP]     1
+# ** Note: $finish    : D:/TOOL/QuestaSim/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 4133275080 ps  Iteration: 61  Instance: /tb_top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at D:/TOOL/QuestaSim/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh line 430
+# Stopped at D:/TOOL/QuestaSim/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh line 430
+# End time: 18:23:24 on Mar 13,2026, Elapsed time: 0:00:15
+# Errors: 0, Warnings: 0

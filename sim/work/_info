@@ -1,0 +1,298 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+!s11f vlog 2021.1 2021.01, Jan 19 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dD:/UVM/I2C_Project/sim
+vclk_divider
+Z2 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z3 !s110 1773410139
+!i10b 1
+!s100 D8NRF7f8Uolam5B2VGH>>1
+I^HHVoKWfW2_MU1]fFn`AK0
+S1
+Z4 dD:/Toturials/Ky 8/Seminar_Egg_Fresh/I2C_Project/sim
+w1773393282
+8../rtl/clk_divider.sv
+F../rtl/clk_divider.sv
+!i122 16
+L0 6 21
+Z5 VDg1SIo80bB@j0V0VzS_@n1
+Z6 OL;L;2021.1;73
+r1
+!s85 0
+31
+Z7 !s108 1773410138.000000
+Z8 !s107 ../rtl/clk_divider.sv|../rtl/i2c_master.sv|
+Z9 !s90 -sv|../rtl/i2c_master.sv|
+!i113 0
+Z10 o-sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z11 tCvgOpt 0
+Yi2c_interface
+R2
+Z12 DXx6 mtiUvm 7 uvm_pkg 0 22 8V[`8]Q0W57le7Z>zYaAj1
+Z13 DXx4 work 7 i2c_pkg 0 22 2;iQYDFkd;R<indl2bo2B1
+Z14 !s110 1773410140
+!i10b 1
+!s100 XVjJ=_d=L?_HPD7aXXjdh0
+IlVFXiLMbE:1i5hN>9lVi>3
+S1
+R4
+Z15 w1773281018
+Z16 8../verif/tb/i2c_interface.sv
+Z17 F../verif/tb/i2c_interface.sv
+Z18 FD:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh
+Z19 FD:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh
+Z20 FD:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh
+Z21 FD:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh
+Z22 FD:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh
+Z23 FD:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh
+Z24 FD:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh
+Z25 FD:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh
+Z26 FD:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh
+Z27 FD:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh
+Z28 FD:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh
+Z29 FD:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh
+!i122 18
+L0 10 0
+R5
+R6
+r1
+!s85 0
+31
+Z30 !s108 1773410140.000000
+!s107 D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh|../verif/tb/tb_top.sv|../verif/tb/i2c_interface.sv|
+Z31 !s90 -sv|+incdir+../verif/env|+incdir+../verif/seq|+incdir+../verif/test|+incdir+../verif/tb|../verif/tb/i2c_interface.sv|../verif/tb/tb_top.sv|
+!i113 0
+R10
+Z32 !s92 -sv +incdir+../verif/env +incdir+../verif/seq +incdir+../verif/test +incdir+../verif/tb -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R11
+vi2c_master
+R2
+R3
+!i10b 1
+!s100 oSGSCkFa:>YKG[?HH1Fha3
+IBJUZg0P@Ro_4Hed:9l4VB2
+S1
+R4
+w1773393418
+8../rtl/i2c_master.sv
+F../rtl/i2c_master.sv
+!i122 16
+L0 4 168
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+Xi2c_pkg
+!s115 i2c_interface
+R2
+R12
+R14
+!i10b 1
+!s100 o6AT<>2^_5eTN9BANf`XT1
+I2;iQYDFkd;R<indl2bo2B1
+S1
+R4
+w1773398219
+8../verif/env/i2c_pkg.sv
+F../verif/env/i2c_pkg.sv
+R18
+R19
+R20
+R21
+R22
+R23
+R24
+R25
+R26
+R27
+R28
+R29
+F../verif/env/i2c_agent_config.svh
+F../verif/seq/i2c_seq_item.svh
+F../verif/env/i2c_sequencer.svh
+F../verif/env/i2c_driver.svh
+F../verif/env/i2c_input_monitor.svh
+F../verif/env/i2c_output_monitor.svh
+F../verif/env/i2c_coverage.svh
+F../verif/env/i2c_scoreboard.svh
+F../verif/env/i2c_agent.svh
+F../verif/env/i2c_env.svh
+F../verif/seq/i2c_sequence.svh
+F../verif/test/i2c_test.svh
+!i122 17
+L0 13 0
+V2;iQYDFkd;R<indl2bo2B1
+R6
+r1
+!s85 0
+31
+!s108 1773410139.000000
+!s107 ../verif/test/i2c_test.svh|../verif/seq/i2c_sequence.svh|../verif/env/i2c_env.svh|../verif/env/i2c_agent.svh|../verif/env/i2c_scoreboard.svh|../verif/env/i2c_coverage.svh|../verif/env/i2c_output_monitor.svh|../verif/env/i2c_input_monitor.svh|../verif/env/i2c_driver.svh|../verif/env/i2c_sequencer.svh|../verif/seq/i2c_seq_item.svh|../verif/env/i2c_agent_config.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh|../verif/env/i2c_pkg.sv|
+!s90 -sv|+incdir+../verif/env|+incdir+../verif/seq|+incdir+../verif/test|+incdir+../verif/tb|../verif/env/i2c_pkg.sv|
+!i113 0
+R10
+R32
+R11
+vi2c_slave_model
+R2
+R14
+!i10b 1
+!s100 i_bBN]W;U5[6H<4d1W`SZ2
+I7Q[nN9Jl_KG;[YT5YNNLK1
+S1
+R4
+R15
+R16
+R17
+!i122 18
+L0 149 133
+R5
+R6
+r1
+!s85 0
+31
+R30
+Z33 !s107 D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh|../verif/tb/tb_top.sv|../verif/tb/i2c_interface.sv|
+R31
+!i113 0
+R10
+R32
+R11
+vtb_top
+R2
+R12
+R13
+R14
+!i10b 1
+!s100 J_C2kBWkX[UKzm5h=HeTW1
+I;V5@jC^;?5`99;K6=gDX<0
+S1
+R4
+w1773281020
+8../verif/tb/tb_top.sv
+F../verif/tb/tb_top.sv
+R18
+R19
+R20
+R21
+R22
+R23
+R24
+R25
+R26
+R27
+R28
+R29
+!i122 18
+L0 7 6521
+R5
+R6
+r1
+!s85 0
+31
+R30
+R33
+R31
+!i113 0
+R10
+R32
+R11
+Ttop_optimized
+!s11d i2c_pkg D:/UVM/I2C_Project/sim/work 1 i2c_interface 1 D:/UVM/I2C_Project/sim/work 
+!s110 1773400981
+Voh8Yk`Q@oMnE?fO[hGz`S3
+04 6 4 work tb_top fast 0
+!s102 +cover=sbfec
+!s124 OEM100
+o+acc +cover=sbfec
+R11
+ntop_optimized
+OL;O;2021.1;73
+R1

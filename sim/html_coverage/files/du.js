@@ -1,0 +1,2 @@
+var g_data = {"data":[{"n":"work.clk_divider","id":7,"zf":1,"tc":100.00,"s":100.00,"b":100.00,"fc":100.00},{"n":"work.i2c_interface","id":1,"zf":1,"tc":38.80,"s":88.63,"b":27.77,"fc":0.00},{"n":"work.i2c_master","id":6,"zf":1,"tc":90.92,"s":92.92,"b":85.96,"fc":100.00,"fe":100.00,"fs":100.00,"ft":66.66},{"n":"work.i2c_pkg","id":3,"zf":1,"tc":45.22,"s":60.62,"b":20.27,"fc":0.00,"g":100.00},{"n":"work.i2c_slave_model","id":8,"zf":1,"tc":51.54,"s":86.76,"b":67.85,"fc":0.00},{"n":"work.tb_top","id":5,"zf":1,"tc":100.00,"s":100.00}]};
+processDuData(g_data);

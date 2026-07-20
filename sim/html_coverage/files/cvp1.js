@@ -1,0 +1,2 @@
+var g_data = {"17":["auto[0:15]","auto[16:31]","auto[32:47]","auto[48:63]","auto[64:79]","auto[80:95]","auto[96:111]","auto[112:127]"],"18":["ADDR_MIN","ADDR_MAX","ADDR_RANDOM"],"19":["WRITE","READ"],"20":["ZERO","MAX","MID_LOW","MID_HIGH"]};
+processCoverpointsMapData(g_data);

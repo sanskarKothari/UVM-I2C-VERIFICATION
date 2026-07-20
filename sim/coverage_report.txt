@@ -1,0 +1,148 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /i2c_pkg
+=== Design Unit: work.i2c_pkg
+=================================================================================
+
+Covergroup Coverage:
+    Covergroups                      1        na        na   100.00%
+        Coverpoints/Crosses          6        na        na        na
+            Covergroup Bins         31        31         0   100.00%
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /i2c_pkg/i2c_coverage/i2c_cov                   100.00%        100          -    Covered              
+    covered/total bins:                                    31         31          -                      
+    missing/total bins:                                     0         31          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint CP_ADDR                                100.00%        100          -    Covered              
+        covered/total bins:                                 8          8          -                      
+        missing/total bins:                                 0          8          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0:15]                                    289          1          -    Covered              
+        bin auto[16:31]                                   619          1          -    Covered              
+        bin auto[32:47]                                   450          1          -    Covered              
+        bin auto[48:63]                                   341          1          -    Covered              
+        bin auto[64:79]                                   858          1          -    Covered              
+        bin auto[80:95]                                   683          1          -    Covered              
+        bin auto[96:111]                                  224          1          -    Covered              
+        bin auto[112:127]                                 220          1          -    Covered              
+    Coverpoint CP_ADDR_EDGE                           100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin ADDR_MIN                                       44          1          -    Covered              
+        bin ADDR_MAX                                       44          1          -    Covered              
+        bin ADDR_RANDOM                                  3596          1          -    Covered              
+    Coverpoint CP_RW                                  100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin WRITE                                        2336          1          -    Covered              
+        bin READ                                         1348          1          -    Covered              
+    Coverpoint CP_DATA                                100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin ZERO                                          123          1          -    Covered              
+        bin MAX                                            91          1          -    Covered              
+        bin MID_LOW                                      1909          1          -    Covered              
+        bin MID_HIGH                                     1561          1          -    Covered              
+    Cross CX_RW_DATA                                  100.00%        100          -    Covered              
+        covered/total bins:                                 8          8          -                      
+        missing/total bins:                                 0          8          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <READ,MID_HIGH>                           653          1          -    Covered              
+            bin <READ,MID_LOW>                            579          1          -    Covered              
+            bin <READ,MAX>                                 44          1          -    Covered              
+            bin <WRITE,MAX>                                47          1          -    Covered              
+            bin <WRITE,MID_HIGH>                          908          1          -    Covered              
+            bin <WRITE,MID_LOW>                          1330          1          -    Covered              
+            bin <READ,ZERO>                                72          1          -    Covered              
+            bin <WRITE,ZERO>                               51          1          -    Covered              
+    Cross CX_RW_ADDR                                  100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <READ,ADDR_RANDOM>                       1302          1          -    Covered              
+            bin <WRITE,ADDR_RANDOM>                      2294          1          -    Covered              
+            bin <READ,ADDR_MAX>                            23          1          -    Covered              
+            bin <WRITE,ADDR_MAX>                           21          1          -    Covered              
+            bin <READ,ADDR_MIN>                            23          1          -    Covered              
+            bin <WRITE,ADDR_MIN>                           21          1          -    Covered              
+
+COVERGROUP COVERAGE:
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /i2c_pkg/i2c_coverage/i2c_cov                   100.00%        100          -    Covered              
+    covered/total bins:                                    31         31          -                      
+    missing/total bins:                                     0         31          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint CP_ADDR                                100.00%        100          -    Covered              
+        covered/total bins:                                 8          8          -                      
+        missing/total bins:                                 0          8          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0:15]                                    289          1          -    Covered              
+        bin auto[16:31]                                   619          1          -    Covered              
+        bin auto[32:47]                                   450          1          -    Covered              
+        bin auto[48:63]                                   341          1          -    Covered              
+        bin auto[64:79]                                   858          1          -    Covered              
+        bin auto[80:95]                                   683          1          -    Covered              
+        bin auto[96:111]                                  224          1          -    Covered              
+        bin auto[112:127]                                 220          1          -    Covered              
+    Coverpoint CP_ADDR_EDGE                           100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin ADDR_MIN                                       44          1          -    Covered              
+        bin ADDR_MAX                                       44          1          -    Covered              
+        bin ADDR_RANDOM                                  3596          1          -    Covered              
+    Coverpoint CP_RW                                  100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin WRITE                                        2336          1          -    Covered              
+        bin READ                                         1348          1          -    Covered              
+    Coverpoint CP_DATA                                100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin ZERO                                          123          1          -    Covered              
+        bin MAX                                            91          1          -    Covered              
+        bin MID_LOW                                      1909          1          -    Covered              
+        bin MID_HIGH                                     1561          1          -    Covered              
+    Cross CX_RW_DATA                                  100.00%        100          -    Covered              
+        covered/total bins:                                 8          8          -                      
+        missing/total bins:                                 0          8          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <READ,MID_HIGH>                           653          1          -    Covered              
+            bin <READ,MID_LOW>                            579          1          -    Covered              
+            bin <READ,MAX>                                 44          1          -    Covered              
+            bin <WRITE,MAX>                                47          1          -    Covered              
+            bin <WRITE,MID_HIGH>                          908          1          -    Covered              
+            bin <WRITE,MID_LOW>                          1330          1          -    Covered              
+            bin <READ,ZERO>                                72          1          -    Covered              
+            bin <WRITE,ZERO>                               51          1          -    Covered              
+    Cross CX_RW_ADDR                                  100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <READ,ADDR_RANDOM>                       1302          1          -    Covered              
+            bin <WRITE,ADDR_RANDOM>                      2294          1          -    Covered              
+            bin <READ,ADDR_MAX>                            23          1          -    Covered              
+            bin <WRITE,ADDR_MAX>                           21          1          -    Covered              
+            bin <READ,ADDR_MIN>                            23          1          -    Covered              
+            bin <WRITE,ADDR_MIN>                           21          1          -    Covered              
+
+TOTAL COVERGROUP COVERAGE: 100.00%  COVERGROUP TYPES: 1
+
+Total Coverage By Instance (filtered view): 100.00%
+

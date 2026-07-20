@@ -1,0 +1,2 @@
+var g_data = {"15":{"pr":"/i2c_pkg","ty":2,"dui":3,"dun":"work.i2c_pkg","cvgs":[{"h":["/i2c_pkg/i2c_coverage/i2c_cov",1,1,16],"cov":[31,31,100.00],"opts":{"goal":"100","merge_instance":"auto(true)"}}]}};
+processCovergroupsData(g_data);
